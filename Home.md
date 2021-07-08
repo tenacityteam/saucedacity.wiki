@@ -1,0 +1,1 @@
+Welcome to the wiki! This Wiki covers documentation regarding the program, along with development and other things.

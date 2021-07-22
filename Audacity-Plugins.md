@@ -3,6 +3,7 @@ Being an Audacity fork, Saucedacity will be able to support the same plugins Aud
 # Proposals
 
 **Proposed by** `generic-pers0n`:
+
 **Disable LADSPA Plugin support**. As LADSPA plugins for Audacity are either outdated, ancient, or unmaintained, I propose that we should go ahead and disable LADSPA Plugin support. **LV2 plugin support will be unaffected**. These types of plugins are essentially 'next-gen' LADSPA plugins and thus will not be disabled or removed anytime soon.
 
 Furthermore, the option to enable LADSPA plugin support will be moved under the new proposed option `-Dsaucedacity_enable_legacy`. The option `-Daudacity_use_ladspa` will be removed.

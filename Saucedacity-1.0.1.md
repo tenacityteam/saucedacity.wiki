@@ -2,7 +2,7 @@ Saucedacity 1.0.1 is an upcoming release. It is currently in alpha and is curren
 
 The following features have been introduced (whether in part or in whole at this moment):
 
-* Old Audacity branding has been replaced with interim Saucedacity branding. **The interim Saucedacity branding is licensed under [CC0](https://creativecommons.org/share-your-work/public-domain/cc0/), or in the public domain**.
+* Old Audacity branding has been replaced with interim Saucedacity branding. **The interim Saucedacity branding is licensed under [CC0](https://creativecommons.org/share-your-work/public-domain/cc0/), essentially in the public domain**.
 
 There are some fixes that are yet to be fixed at this time:
 

@@ -9,3 +9,5 @@ The following features a planned to be implemented.
   * Note that any existing CMake options prefixed with `audacity` will remain prefixed with that name. Any *new* options will be prefixed with `saucedacity`. This is in order to contrast the changes made between Audacity and Saucedacity.
 
   * It's likely planned that some features enabling support for legacy (or ancient) versions of Audacity might be migrated under the aforementioned option. Additionally, there is the possibility of removing these features retaining support between these ancient versions. However, like with everything right now, feel free to discuss in #2
+
+  * LADSPA plugin support will be moved under this option. The option `-Daudacity_use_ladspa` will be removed, as the majority of LADSPA plugins are outdated, old, or unmaintained. Therefore, LADSPA plugin support is considered a legacy feature in Saucedacity and will be migrated under this option. **LV2 plugins are unaffected and will remain supported**.

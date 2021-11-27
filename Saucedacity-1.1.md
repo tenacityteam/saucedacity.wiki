@@ -21,7 +21,8 @@ The following features were implemented:
 * A new compile-time option named `saucedacity_enable_legacy` (`=on|off`) was introduced. Right now, this will only disable the ability to automatically convert projects from the project format used in Audacity 0.98 to 1.0 and LADSPA plugin support (LV2 plugins are unaffected, see below). By default, this will remain `on`, meaning enabled, but this might change in the future (again, feel free to discuss in #2).
   * As a side note, any existing CMake options prefixed with `audacity` will remain prefixed with that name. Any *new* options will be prefixed with `saucedacity`. This is in order to contrast the changes made between Audacity and Saucedacity.
 
-  * It's planned to move several 
+  * It's planned to move several legacy features of Saucedacity under this monolithic option.
+
   * Compiling LADSPA plugin support has changed. The option `-Daudacity_use_ladspa` has been removed, as the majority of LADSPA plugins are outdated, old, or unmaintained (coming from Audacity's wiki page on LADSPA plugins itself, or possibly another Audacity wiki page). Therefore, LADSPA plugin support is considered a legacy feature in Saucedacity and will be migrated under this option. **As stated before, LV2 plugins are unaffected and will remain supported**.
 
 # 9/11 Dedication

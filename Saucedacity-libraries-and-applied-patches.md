@@ -3,7 +3,7 @@ The following libraries listed are used in Saucedacity with the following applie
 This page is a work in progress. There might be some errors
 
 # (lib)expat
-**Version**: 2.1.0
+**Version**: 2.2.9
 
 **Needs updating**: yes
 

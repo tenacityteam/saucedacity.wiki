@@ -4,12 +4,16 @@ This page is a work in progress. There might be some errors
 
 # (lib)expat
 **Version**: 2.1.0
+
 **Needs updating**: yes
+
 **Patches**: None
 
 # libflac
 **Version**: 1.3.1
+
 **Needs updating**: yes
+
 ** Patches**:
 * mac-asm-fixes.patch: Fixes build on macOS 10.4 (Intel) by creating an object format fro Mach-O.
   * We might be able to get rid of this depending on the age, but we're unable to test this.
@@ -19,16 +23,21 @@ This page is a work in progress. There might be some errors
 
 # libid3tag
 (Comes with libmad below)
+
 **Version**: Unknown
+
 **Patches**:
 * `libid3tag-srcdir.patch`: Adds srcdir handling
+
 **Other changes**:
 * `[-Wall foreign]` added to AM_INIT_AUTOMAKE to avoid autoreconf failures
 * `--no-verify` removed from ltconfig to prevent config failures
 
 # libmad
 **Version**: 0.51.1 (beta)
+
 **Needs updating**: No
+
 **Patches**:
 * `libmad-mp2-out-of-spec.patch`: Import some forms of MP2 files that are theoretically out of spec but in practice work fine (msmeyer)
 * `osx-universal-build.patch`: Makes build work on OS X for universal binary by using compiler defined symbols for targets as well as hosts.
@@ -36,12 +45,16 @@ This page is a work in progress. There might be some errors
 
 # libnyquist
 **Version**: r331 (r3.16+)
+
 **Needs updating**: No
+
 **Patches**: None.
 
 # libogg
 **Version**: 1.3.1
+
 **Needs updating**: Maybe? Can't find source.
+
 **Patches**:
 * `autotools.patch`: Fixes all Autotools warnings. `configure.in` was renamed to `configure.ac` aafter applying the patch
 
@@ -49,12 +62,16 @@ This page is a work in progress. There might be some errors
 
 # libsndfile
 **Version**: 1.0.29rc2+git4bdd741
+
 **Needs updating**: Yes.
+
 **Patches**: None / N/A
 
 # libsoxr
 **Version**: 0.1.1
+
 **Needs updating**: Yes
+
 **Patches**:
 * `libsoxr/configure` file: modified CMake params
 * `add-make-check-support.patch`: Add a check target for GNU Autotools integration
@@ -62,7 +79,9 @@ This page is a work in progress. There might be some errors
 
 # libvamp
 **Version**: 2.5
+
 **Needs updating**: yes (latest version 2.9)
+
 **Patches**:
 * `fix-linkage-against-dl.patch`: Fix linkage against dl for hostsdk library
 * `fix-all-target.patch`: Fix all target to not build disabled targets
@@ -70,19 +89,25 @@ This page is a work in progress. There might be some errors
 
 # libvorbis
 **Version**: 1.3.3
+
 **Needs updating**: N/A
+
 **Patches**: `autotools.patch` (Fix all autotools warnings)
 
 # lv2
 *The source tree has several other libraries merged into LV2.*
 
 **Version**: Varies (see `lib-src/audacity-patches.txt` for more info)
+
 **Needs updating**: Maybe, haven't fully checked (see Version field above for more details)
+
 **Patches**: N/A, multiple libraries are merged into LV2 in our source tree
 
 # portaudio-v19
 **Version**: commit 3ebfacc (made Fri Apr 26 16:48:28 2019)
+
 **Needs updating**: maybe, but not a priority based on the snapshot date (further research is required, however)
+
 **Patches**:
 * `portmixer/portaudio.patch`: Add features needed to make portmixer work
 * `portaudio-srcdir.patch`: Adds srcdir handling
@@ -97,7 +122,9 @@ This page is a work in progress. There might be some errors
 
 # portmidi
 **Version**: SVN snapshot from 227
+
 **Needs updating**: N/A
+
 **Patches**: None
 
 # portsmf
@@ -110,7 +137,9 @@ This page is a work in progress. There might be some errors
 
 # sqlite
 **Version**: 3.32.3
+
 **Needs updating**: Yes
+
 **Patches**: N/A
 
 # twolame

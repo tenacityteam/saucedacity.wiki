@@ -9,6 +9,8 @@ This page is a work in progress. There might be some errors
 
 **Patches**: None
 
+**Status**: N/A (added through Conan)
+
 # libflac
 **Version**: 1.3.1
 
@@ -16,10 +18,14 @@ This page is a work in progress. There might be some errors
 
 ** Patches**:
 * mac-asm-fixes.patch: Fixes build on macOS 10.4 (Intel) by creating an object format fro Mach-O.
-  * We might be able to get rid of this depending on the age, but we're unable to test this.
+  * We might be able to get rid of this due to its age, but we're unable to test this.
 * add-maintainer-mode.patch: Disable autotools rebuilds
 * bypass-constraint-problem.patch: Gets around problems with older GCC versions with Xcode.
   * This shouldn't be necessary anymore
+
+**Source (for submodule)**: https://github.com/xiph/flac
+
+**Status**: Not started.
 
 # libid3tag
 (Comes with libmad below)
@@ -33,6 +39,8 @@ This page is a work in progress. There might be some errors
 * `[-Wall foreign]` added to AM_INIT_AUTOMAKE to avoid autoreconf failures
 * `--no-verify` removed from ltconfig to prevent config failures
 
+**Status**: Not started
+
 # libmad
 **Version**: 0.51.1 (beta)
 
@@ -42,6 +50,8 @@ This page is a work in progress. There might be some errors
 * `libmad-mp2-out-of-spec.patch`: Import some forms of MP2 files that are theoretically out of spec but in practice work fine (msmeyer)
 * `osx-universal-build.patch`: Makes build work on OS X for universal binary by using compiler defined symbols for targets as well as hosts.
   * This should be dropped. This patch shouldn't be relevant anymore
+
+**Status**: Not started
 
 # libnyquist
 **Version**: r331 (r3.16+)
@@ -60,12 +70,16 @@ This page is a work in progress. There might be some errors
 
 * AM_MAINTAINER_MODE has been called with "disable" in `configure.ac" to disable autotools rebuilds by default.
 
+**Status**: Not started
+
 # libsndfile
 **Version**: 1.0.29rc2+git4bdd741
 
 **Needs updating**: Yes.
 
 **Patches**: None / N/A
+
+**Status**: In progress
 
 # libsoxr
 **Version**: 0.1.1
@@ -120,12 +134,16 @@ This page is a work in progress. There might be some errors
 * `16bit.patch`: Bug 193 - Audacity can't record at > 16-bit under MME or Windows DirectSound
 * `ringbuf.patch`: pa_ringbuffer.c wasn't compiled by Travis, that broke the build
 
+**Status**: Not yet started
+
 # portmidi
 **Version**: SVN snapshot from 227
 
 **Needs updating**: N/A
 
 **Patches**: None
+
+**Status**: Not yet started
 
 # portsmf
 
@@ -141,5 +159,7 @@ This page is a work in progress. There might be some errors
 **Needs updating**: Yes
 
 **Patches**: N/A
+
+**Status**: Not yet started
 
 # twolame

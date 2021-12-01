@@ -1,5 +1,7 @@
 The following libraries listed are used in Saucedacity with the following applied patches. This information is taken from `lib-src/audacity-patches.txt`.
 
+Note: it is likely that "submodulizing" these libraries will result in any previously applied Audacity patches being dropped. We cannot find these patches, meaning that we will have to use vanilla versions of these libraries (or "re-create" them where need be).
+
 This page is a work in progress. There might be some errors
 
 # (lib)expat
@@ -25,7 +27,10 @@ This page is a work in progress. There might be some errors
 
 **Source (for submodule)**: https://github.com/xiph/flac
 
-**Status**: Not started.
+**Status**: In progress
+* Submodule added
+* **All patches dropped** (see above notice)
+* Fix required in order to use later versions (for 1.3.2+)
 
 # libid3tag
 (Comes with libmad below)
@@ -80,6 +85,8 @@ This page is a work in progress. There might be some errors
 **Patches**: None / N/A
 
 **Status**: In progress
+* Submodule added
+* Fix required in order to use later versions (for 1.0.30+)
 
 # libsoxr
 **Version**: 0.1.1

@@ -111,9 +111,11 @@ This page is a work in progress. There might be some errors
 # libvorbis
 **Version**: 1.3.3
 
-**Needs updating**: N/A
+**Needs updating**: Yes
 
 **Patches**: `autotools.patch` (Fix all autotools warnings)
+
+**Status**: Not started yet
 
 # lv2
 *The source tree has several other libraries merged into LV2.*

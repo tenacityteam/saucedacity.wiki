@@ -98,6 +98,8 @@ This page is a work in progress. There might be some errors
 * `add-make-check-support.patch`: Add a check target for GNU Autotools integration
 * `libsoxr-srcdir.patch`: Adds srcdir handling
 
+**Status**: Not yet started
+
 # libvamp
 **Version**: 2.5
 
@@ -107,6 +109,8 @@ This page is a work in progress. There might be some errors
 * `fix-linkage-against-dl.patch`: Fix linkage against dl for hostsdk library
 * `fix-all-target.patch`: Fix all target to not build disabled targets
 * `libvamp-srcdir.patch`: Adds srcdir handling
+
+**Status**: Not yet started
 
 # libvorbis
 **Version**: 1.3.3
@@ -118,7 +122,7 @@ This page is a work in progress. There might be some errors
 **Patches**: `autotools.patch` (Fix all autotools warnings)
 
 **Status**: Finished.
-* Fully updated to 1.3.7.
+* Updated to 1.3.7.
 * Needs testing, but so far so good.
 
 # lv2
@@ -129,6 +133,8 @@ This page is a work in progress. There might be some errors
 **Needs updating**: Maybe, haven't fully checked (see Version field above for more details)
 
 **Patches**: N/A, multiple libraries are merged into LV2 in our source tree
+
+**Status**: Not yet started
 
 # portaudio-v19
 **Version**: commit 3ebfacc (made Fri Apr 26 16:48:28 2019)
@@ -160,11 +166,43 @@ This page is a work in progress. There might be some errors
 
 # portsmf
 
+**Version**: SVN revision 227
+
+**Patches**:
+* `autotools.patch` - Fix all autotools warnings
+* `autotools-fix-make-dist.patch` - Correct file lists to make dist target work.
+
+**Status**: Not yet started
+
 # portmixer
+
+Maintained by Audacity, not much told by `audacity-patches.txt`.
 
 # sbsms
 
+**Version**: 2.2.0
+
+**Needs updating**: maybe, can be updated to CMake build version (2.3.0?)
+
+**Patches**: None(?)
+
+**Status**: Not yet started
+
 # soundtouch
+
+**Version**: 1.7.1
+
+**Needs updating**: **Yes, but see notes below**
+
+* The latest version of SoundTouch is 2.3.1.
+* This is an entire major version forward. Quite some work might be required in order to update this library.
+
+**Patches**:
+
+* `autotools.patch` - Fix all autotools warnings
+* `AM_MAINTAINER_MODE([disable])` has been added to configure.ac to disable autotools rebuilds.
+
+**Status**: Not yet started, likely will be deferred for lib-src rework
 
 # sqlite
 **Version**: 3.32.3
@@ -176,3 +214,14 @@ This page is a work in progress. There might be some errors
 **Status**: Not yet started
 
 # twolame
+
+**Version**: 0.3.13
+
+**Needs updating**: Yes
+
+**Patches**:
+
+* `fix-tests.patch` - Terminate AM_TESTS_ENVIRONMENT by a semicolon
+* `AM_MAINTAINER_MODE` has been added to configure.ac to disable autotools rebuilds by default
+
+**Status**: Not yet started

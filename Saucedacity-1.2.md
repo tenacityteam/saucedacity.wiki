@@ -2,8 +2,8 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It is planned 
 
 1. Drop the 'IsSaucedacity' preference. This was...kind of useless anyways. [**Done**]
 2. Add a new theme to Saucedacity. This is based on Audacity's default theme. (Audacity's theme will still be kept). [**In Progress**]
-3. Add a Recording Options dialog Transport > Recording. [**Planned**]
-4. Add a changelog to Saucedacity. This is taken from Audacity, although our implementation appears to be different from Audacity's. [**Done**].
+3. Add a changelog to Saucedacity. This is taken from Audacity, although our implementation appears to be different from Audacity's. [**Done**].
+4. Bug fixes (namely #22) and removal of old obsolete code [**In Progress**]
 
 # Release Info Table
 | Name                  | Value                           |

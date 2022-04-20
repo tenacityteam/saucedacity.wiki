@@ -8,9 +8,9 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It is planned 
 # Release Info Table
 | Name                  | Value                           |
 |-----------------------|---------------------------------|
-| Release Version       | 1.2                            |
+| Release Version       | 1.2                             |
 | Release Date          | Unreleased                      |
-| Audacity Version      | 3.0.4<sup>1,2</sup>               |
+| Audacity Version      | 3.0.4<sup>1,2</sup>             |
 | Platform availability | Windows (x86, x64), Linux (x64) |
 
 <sup>1</sup>It was planned to rebase off of Audacity 3.0.5, but this ultimately didn't happen.
@@ -20,7 +20,7 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It is planned 
 # macOS Warning
 * ~~This version of Saucedacity has a known issue that has already been fixed in Audacity 3.0.5 (our upstream counterpart) that could cause project corruption on macOS (see [this issue](https://github.com/audacity/audacity/issues/1571) for more info). This issue has unfortunately been given a lower priority since we lack the resources/manpower for macOS development.~~
 
-~~It is planned to merge this fix into Saucedacity. Windows and Linux users are unaffected.~~ **This issue had already been fix (or should be).**
+  ~~It is planned to merge this fix into Saucedacity. Windows and Linux users are unaffected.~~ **This issue had already been fix (or should be).**
 
 * This will be the first release of Saucedacity that will be **guaranteed** to build on macOS thanks to a renewed interest in GitHub Actions. **It is not guaranteed that Saucedacity will run properly. This is a start in getting macOS support underway, although further progress on macOS will be halted by the continued fact that we lack access to any Mac hardware to test Saucedacity on.
 

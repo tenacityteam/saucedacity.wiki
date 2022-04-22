@@ -8,12 +8,12 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It will have t
 5. Bug fixes (namely #22) and removal of old obsolete code [**In Progress**]
 
 # Release Info Table
-| Name                  | Value                           |
-|-----------------------|---------------------------------|
-| Release Version       | 1.2                             |
-| Release Date          | Unreleased                      |
-| Audacity Version      | 3.0.4<sup>1,2</sup>             |
-| Platform availability | Windows (x86, x64), Linux (x64) |
+| Name                  | Value                                          |
+|-----------------------|------------------------------------------------|
+| Release Version       | 1.2                                            |
+| Release Date          | Unreleased                                     |
+| Audacity Version      | 3.0.4<sup>1,2</sup>                            |
+| Platform availability | Windows (x86, x64), macOS (Intel), Linux (x64) |
 
 <sup>1</sup>It was planned to rebase off of Audacity 3.0.5, but this ultimately didn't happen.
 
@@ -27,3 +27,8 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It will have t
 * This will be the first release of Saucedacity that will be **guaranteed** to build on macOS thanks to a renewed interest in GitHub Actions. **It is not guaranteed that Saucedacity will run properly. This is a start in getting macOS support underway, although further progress on macOS will be halted by the continued fact that we lack access to any Mac hardware to test Saucedacity on.
 
   * Should you test Saucedacity on macOS, keep in mind that **OS X 10.9 to OS X 10.11 are not believed to be supported**. The minimum macOS SDK was raised to 10.12 due to the use of `uncaught_exceptions` in `lib-exceptions` (where OS X 10.9-10.11 lack a proper definition in their standard libraries).
+
+# Build Changes
+* Linux builds will now be provided as AppImages
+* Windows installers will now be provided in addition to zip files
+* macOS Intel binaries are available. In the future, we might test Apple Silicon builds.

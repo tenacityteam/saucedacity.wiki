@@ -1,9 +1,11 @@
-Saucedacity 1.2 is the latest development release of Saucedacity. It is planned to have the following features and changes:
+Saucedacity 1.2 is the latest development release of Saucedacity. It will have the following features:
 
 1. Drop the 'IsSaucedacity' preference. This was...kind of useless anyways. [**Done**]
 2. Add a new theme to Saucedacity. This is based on Audacity's default theme. (Audacity's theme will still be kept). [**In Progress**]
+  a. Maybe set the dark theme as the default theme?
 3. Add a changelog to Saucedacity. This is taken from Audacity, although our implementation appears to be different from Audacity's. [**Done**].
-4. Bug fixes (namely #22) and removal of old obsolete code [**In Progress**]
+4. Split looping from the play button, adding a dedicated loop button. [**In Progress**]
+5. Bug fixes (namely #22) and removal of old obsolete code [**In Progress**]
 
 # Release Info Table
 | Name                  | Value                           |

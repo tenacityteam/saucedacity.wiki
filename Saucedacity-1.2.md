@@ -2,10 +2,8 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It will have t
 
 1. Drop the 'IsSaucedacity' preference. This was...kind of useless anyways. [**Done**]
 2. Add a new theme to Saucedacity. This is based on Audacity's default theme. (Audacity's theme will still be kept). [**In Progress**]
-  a. Maybe set the dark theme as the default theme?
-3. Add a changelog to Saucedacity. This is taken from Audacity, although our implementation appears to be different from Audacity's. [**Done**].
-4. Split looping from the play button, adding a dedicated loop button. [**In Progress**]
-5. Bug fixes (namely #22) and removal of old obsolete code [**In Progress**]
+3. Bug fixes (namely #22) and removal of old obsolete code [**In Progress**]
+4. Some reworks to separate our logic (e.g. audio processing) code from any reliance on wxWidgets.
 
 # Release Info Table
 | Name                  | Value                                          |
@@ -29,6 +27,6 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It will have t
   * Should you test Saucedacity on macOS, keep in mind that **OS X 10.9 to OS X 10.11 are not believed to be supported**. The minimum macOS SDK was raised to 10.12 due to the use of `uncaught_exceptions` in `lib-exceptions` (where OS X 10.9-10.11 lack a proper definition in their standard libraries).
 
 # Build Changes
-* Linux builds will now be provided as AppImages
+* We can now build AppImages for Linux, but it appears that they don't work.
 * Windows installers will now be provided in addition to zip files
 * macOS Intel binaries are available. In the future, we might test Apple Silicon builds.

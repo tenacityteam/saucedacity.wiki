@@ -24,7 +24,7 @@ With that out of the way, let's get started.
 When you are finished, make sure to save the modified PO file.
 
 ## Creating a new translation
-1. Clone this repository. You can do this through `git clone https://github.com/saucedacity/saucedacity`.
+1. Clone this repository. You can do this through `git clone --recurse-submodules https://github.com/saucedacity/saucedacity`.
   a. If you already have cloned this repository, ensure that it is up-to-date by running `git pull`.
 2. In poEdit, click on 'Create new translation'. You will then need to select `audacity.pot` in `locale/` in the repo.
 3. A dialog window will pop up asking for the language code. Select the appropriate language code for that language.
@@ -32,7 +32,7 @@ When you are finished, make sure to save the modified PO file.
 5. Save the new translation.
 
 ## Testing your translations
-1. [Build Saucedacity from source](https://g
+1. Build Saucedacity from source.
 2. Create a new folder for your new translation. On Linux, this should be in `/usr/share/saucedacity/locale` or similar, e.g. `/usr/local/share/saucedacity/locale`. On Windows, this should be in . Be sure to look at [this file from wxWidgets](https://github.com/wxWidgets/wxWidgets/blob/WX_3_0_BRANCH/src/common/languageinfo.cpp) to ensure you use the correct language code. For example, the language code for Punjabi is "pa", so you would create a new folder in the appropriate folder on the appropriate platform.
 3. Rename the saved file to 'Audacity.mo' (FIXME: this might have to be 'Saucedacity.mo' or similar, someone please test) and paste it into the newly created folder.
 4. Open Saucedacity. Then, go to Edit > Preferences... > Interface. Under 'Language', select the language you created, then click 'OK'. You should be able to see your translations take effect.

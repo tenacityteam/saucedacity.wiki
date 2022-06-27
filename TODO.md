@@ -1,12 +1,10 @@
 Below are some general tasks that need to be done for the project.
 
-* ~~Come up with a new name, see [#2](https://github.com/generic-pers0n/audacity/issues/2) for that~~
 * Setup IRC (Libera.Chat perhaps), Discord, website, etc.
   * Used some existing ones 
-* Decide what to do (e.g. if we should add features), see [#2](https://github.com/generic-pers0n/audacity/issues/2) for that.
-  * Part of this has already been decided, albeit not for the long run. Also see generic-pers0n's YouTube channel for more details.
+* Rewrite or rework most of our back-end code (including audio processing code) to be independent of wxWidgets. This allows for a cleaner organization for our codebase.
 
 Below are some general tasks that need to be done for the wiki:
 
-* Maybe import Audacity wiki pages, updating them as needed (e.g. changing names, links, etc).
-* Write Wiki policy.
+* Import Audacity wiki pages, updating them as needed (e.g. changing names, links, etc).
+* Write a wiki policy.

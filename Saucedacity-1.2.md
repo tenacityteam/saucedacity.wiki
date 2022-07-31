@@ -1,4 +1,4 @@
-Saucedacity 1.2 is the latest development release of Saucedacity. It will have the following features:
+Saucedacity 1.2 is the latest beta release of Saucedacity. It will have the following features:
 
 1. Drop the 'IsSaucedacity' preference. This was...kind of useless anyways. [**Done**]
 2. Add a new theme to Saucedacity. This is based on Audacity's default theme. (Audacity's theme will still be kept). [**Mostly Complete**]
@@ -8,6 +8,8 @@ Saucedacity 1.2 is the latest development release of Saucedacity. It will have t
     * #28 (and related) - **In Progress**
 
 4. Some reworks to separate our logic (e.g. audio processing) code from any reliance on wxWidgets. [**In progress; not going to be fully completed by this release**]
+
+5. Possibly merge some of Tenacity's work into Saucedacity. This might not happen by this release but it will happen at one point. [**In discussion**]
 
 # Release Info Table
 | Name                  | Value                                          |

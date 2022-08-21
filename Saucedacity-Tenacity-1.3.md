@@ -2,7 +2,7 @@ Saucedacity/Tenacity 1.3 is a planned future release succeeding Saucedacity 1.2.
 
 # Release Agenda (Unfinished)
 * **Tenacity merges**:
-  * Merge themes
+  * Merge themes - **done**
   * Merge build system
   * Merge translations
   * Merge new compressor

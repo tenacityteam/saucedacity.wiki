@@ -1,29 +1,27 @@
-Saucedacity 1.2 is the latest beta release of Saucedacity. It will have the following features:
+Saucedacity 1.2 is the 3rd and final release under the name "Saucedacity". It has the following changes:
 
-1. Drop the 'IsSaucedacity' preference. This was...kind of useless anyways. [**Done**]
-2. Add a new theme to Saucedacity. This is based on Audacity's default theme. (Audacity's theme will still be kept). [**Mostly Complete**]
+1. Dropped the 'IsSaucedacity' preference. This was...kind of useless anyways. [**Done**]
+2. Added a new theme to Saucedacity. This is based on Audacity's default theme. (Audacity's theme will still be kept). [**Mostly Complete**]
 3. Bug fixes (namely #22) and removal of old obsolete code
     * #20 - **Done**
     * #22 - **Done**
-    * #28 (and related) - **In Progress**
+    * #28 (and related) - **Done**
 
-4. Some reworks to separate our logic (e.g. audio processing) code from any reliance on wxWidgets. [**In progress; not going to be fully completed by this release**]
-
-5. Possibly merge some of Tenacity's work into Saucedacity. This might not happen by this release but it will happen at one point. [**In discussion**]
+4. Beginning of separating our logic (e.g. audio processing) code from any reliance on wxWidgets. (This is still in progress)
 
 # Release Info Table
 | Name                  | Value                                          |
 |-----------------------|------------------------------------------------|
 | Release Version       | 1.2                                            |
-| Release Date          | Unreleased                                     |
-| Audacity Version      | 3.0.4<sup>1,2,3,4</sup>                            |
+| Release Date          | 2022-08-03                                     |
+| Audacity Version      | 3.0.4<sup>1,2,3,4</sup>                        |
 | Platform availability | Windows (x86, x64), macOS (Intel), Linux (x64) |
 
 <sup>1</sup>It was planned to rebase off of Audacity 3.0.5, but this ultimately didn't happen.
 
 <sup>2</sup>This includes a (cherry-picked) fix from Audacity 3.0.5, fixing an issue with possible data loss.
 
-<sup>3</sup>We have expressed interest in merging parts of Tenacity I to Saucedacity. However, a name change is likely to happen first.
+<sup>3</sup>We have expressed interest in merging parts of Tenacity into Saucedacity. This is currently under way, and our name will be changed once we have enough features merged.
 
 <sup>4</sup>From here on out, we will no longer include this field in our release info tables.
 
@@ -32,7 +30,7 @@ There were some unplanned changes that made their way into Saucedacity 1.2, but 
 
 * **We now use Tenacity's libmad instead of Audacity's**. This reduces our use of Conan by one library (yes, it's not much). We plan to remove Conan in the future.
 
-* **Saucedacity's preference directory on Linux has changed**. It is now located in `XDG_CONFIG_HOME` on Linux. **Windows users do not need to worry about this"*.
+* **Saucedacity's preference directory on Linux has changed**. It is now located in `XDG_CONFIG_HOME/saucedacity` (usually `~/.config/saucedacity`) on Linux. **Windows users do not need to worry about this"*.
 
 # macOS
 
@@ -42,4 +40,4 @@ There were some unplanned changes that made their way into Saucedacity 1.2, but 
 
 # Build Changes
 * We can now build AppImages for Linux.
-* Windows ZIP files now in lude installers in addition to a Windows ZIP.
+* Windows ZIP files now include installers in addition to a Windows ZIP.
